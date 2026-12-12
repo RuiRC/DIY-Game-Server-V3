@@ -326,7 +326,6 @@ chmod +x open-port.sh
 | --- | --- |
 | `wg-quick`: `Name or service not known` | Wrong DNS on the VM: fix `nameservers` in netplan, `sudo netplan apply` |
 | Handshake OK, Gerbil ping says `Required key not available` | The site has no resource yet: create one. Still failing: wait a few minutes. Last resort: delete the site, recreate it once, use the new config |
-| VM can't ping `<GERBIL_IP>` | Normal; ping from the Oracle side |
 | No certificate, Traefik log says `no valid A records found` | Add the DNS record to Cloudflare, then `docker compose restart traefik` |
 | Panel uploads fail | `TRUSTED_PROXIES` is missing `<GERBIL_IP>` |
 | Node red, console won't connect | "HTTPS with (reverse) proxy", ports 443/8080, `ssl.enabled: false`, Pangolin auth off |
